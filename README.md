@@ -17,7 +17,7 @@ I run my own platform that **connects professional Arab translators with interna
 - Data Classification / Annotation
 - Bilingual HTML Development
 
-📍 Check my website: [https://zyyazan.sy]
+📍 📍 Check my website: [https://zyyazan.sy](https://zyyazan.sy)
 
 ---
 
